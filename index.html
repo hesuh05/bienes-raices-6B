@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="styles.css">
+    <title>GeoPWA</title>
+</head>
+<body>
+    <h1>Geolocalizacion PWA</h1>
+    <button id="btn-ubicar">Ubicar</button>
+    <p>Coordenadas: <span id="coordenadas"></span></p>
+    <p>Destino: <span id="destino">Pendiente</span></p>
+    <button id="btn-seguimiento">Iniciar seguimiento</button>
+    <button id="btn-detener" disabled>Detener seguimiento</button>
+    <p id="estado" aria-live="polite">Selecciona un destino en el mapa.</p>
+    <div id="map"></div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
