@@ -83,6 +83,7 @@ document.getElementById('btn-ubicar').addEventListener('click', () => {
 
     navigator.geolocation.getCurrentPosition((position) => {
         updateCurrentLocation(position);
+        navigator.vibrate([200, 100, 200])
     }, (error) => {
         const message = getLocationError(error);
         statusElement.textContent = message;
